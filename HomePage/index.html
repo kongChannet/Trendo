@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <title>Clothing Shop - Trendo</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#" onclick="showHome(); return false;">
+                    Trendo
+                </a>
+            </div>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="Search" placeholder="Search..." onkeyup="searchClothing()">
+            </div>
+
+            <ul class="nav-links">
+                <li>
+                    <a href="#" onclick="showHome(); return false;">
+                        <i class="fa-regular fa-house"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" onclick="showFavorites(); return false;">
+                        <i class="fa-regular fa-heart"></i>
+                    </a>
+                </li>
+
+                <li class="bag-icon">
+                    <a href="#">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                    <span class="icon-count" id="bag-count">
+                        0
+                    </span>
+                </li>
+
+                <li>
+                    <a href="../Login/Login.html">
+                        <i class="fa-regular fa-user"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <img class="image-banner"
+            src="https://zandokh.com/image/catalog/banner/2026/ZANDO%20App/Collection/Web(2160x543).jpg"
+            alt="Trendo clothing sale">
+    </div>
+
+    <main id="homePage">
+        <section class="product-section">
+            <div class="big-save-logo">
+                ⏰ Biggest Savings Ever 💰
+            </div>
+
+            <div class="big-save-cards-container">
+                <div class="big-save-cards">
+                    <div class="image-container">
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-06/12226022679/STU_1758-cr-450x672.jpg"
+                            alt="Summer Dress" class="product-img">
+                    </div>
+                    <div class="price-fav">
+                        <p class="price">
+                            $10
+                            <span class="old-price">$20</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="detail-add-card">
+                        <h3 class="product-name">
+                            Summer Dress
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="big-save-cards">
+                    <div class="image-container">
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/10212607052/HOLYTEE%20(4)-cr-450x672.jpg"
+                            alt="Baby Tee" class="product-img">
+                    </div>
+
+                    <div class="price-fav">
+                        <p class="price">
+                            $10
+                            <span class="old-price">$20</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="detail-add-card">
+                        <h3 class="product-name">
+                            Baby Tee
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="big-save-cards">
+                    <div class="image-container">
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/22226022292/STU_5971.jpg"
+                            alt="Long Sleeve Crop Top" class="product-img">
+                    </div>
+
+                    <div class="price-fav">
+                        <p class="price">
+                            $10
+                            <span class="old-price">$20</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="detail-add-card">
+                        <h3 class="product-name">
+                            Long Sleeve Crop-Top
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="big-save-cards">
+                    <div class="image-container">
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/22226042557/STU_1562.jpg"
+                            alt="Sleeveless Fitted Top" class="product-img">
+                    </div>
+
+                    <div class="price-fav">
+                        <p class="price">
+                            $10
+                            <span class="old-price">$20</span>
+                        </p>
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="detail-add-card">
+                        <h3 class="product-name">
+                            Sleeveless Fitted Top
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-07-II/12226042877/STU_8123-cr-450x672.jpg"
+                            alt="Essential Cropped Tee" class="product-img">
+
+                    </div>
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $10
+                            <span class="old-price">$20</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            Essential Cropped Tee
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="product-section">
+
+            <div class="big-save-logo">
+                ⏰ Man Trending 💰
+            </div>
+
+            <div class="big-save-cards-container">
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/10112608341/wwyn%20(3).jpg"
+                            alt="Zip Up Sweatshirt" class="product-img">
+
+                    </div>
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $15
+                            <span class="old-price">$30</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            ZIP UP SWEATSHIRT
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/2112602872/STU_6088.jpg"
+                            alt="Man Long Sleeve Tee" class="product-img">
+
+                    </div>
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $15
+                            <span class="old-price">$30</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            Man Long-Sleeve Tee
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/2112602845/STU_7833.jpg"
+                            alt="Man Short Sleeve Shirt" class="product-img">
+
+                    </div>
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $15
+                            <span class="old-price">$30</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            Man Short-Sleeve Shirt
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/10112607334/we%20(7).jpg"
+                            alt="Man Baggy Jeans" class="product-img">
+
+                    </div>
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $15
+                            <span class="old-price">$30</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            MAN BAGGY JEANS
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="big-save-cards">
+
+                    <div class="image-container">
+
+                        <span class="badge-on-img">
+                            50%
+                        </span>
+
+                        <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/products/2026-08/10112607306/GWYN%20(6).jpg"
+                            alt="Neon Riot Tee" class="product-img">
+
+                    </div>
+
+
+                    <div class="price-fav">
+
+                        <p class="price">
+                            $15
+                            <span class="old-price">$30</span>
+                        </p>
+
+                        <button class="favorite-btn" onclick="addFav(this)">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="detail-add-card">
+
+                        <h3 class="product-name">
+                            NEON RIOT TEE
+                        </h3>
+
+                        <button onclick="plus()" class="add-to-cart-btn">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <button onclick="minus()" class="un-add-to-cart-btn">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <section id="no-results" class="no-results">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <h2>
+            No products found
+        </h2>
+
+        <p>
+            Try searching for another clothing item.
+        </p>
+
+    </section>
+
+    <section id="favoritePage">
+
+        <h2>
+            Your Favorites ❤️
+        </h2>
+
+        <div class="favorite-container" id="favorite-container"></div>
+
+    </section>
+
+    <section class="contact-section" id="contact">
+
+        <div class="contact-left">
+
+            <h2>
+                We are here to help!
+            </h2>
+
+            <div class="contact-info">
+
+                <p>
+                    Have a question about our clothing,
+                    sizes, orders, or store services?
+                    Let us know how we can best assist you.
+                </p>
+
+                <p>
+                    Our friendly team is always ready to
+                    help you find the perfect style and make
+                    your shopping experience easy and enjoyable.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="contact-right">
+
+            <form class="contact-form" onsubmit="sent(event)">
+
+                <input type="text" placeholder="Name" required>
+
+                <input type="email" placeholder="Email" required>
+
+                <input type="tel" placeholder="Phone number">
+
+                <textarea placeholder="Message" required></textarea>
+
+                <button type="submit">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="thank-you" id="thankYou">
+
+            <div class="thank-you-box">
+
+                <h2>
+                    Thank You!
+                </h2>
+
+                <p>
+                    Your message has been sent successfully.
+                </p>
+
+                <button type="button" onclick="closeThankBox()">
+                    OK
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Feedback
+                </h3>
+
+                <p>
+                    We'd love to hear what you think!
+                </p>
+
+                <a href="../Feedback/Feedback.html">
+                    Give Feedback
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Location
+                </h3>
+
+                <p>
+                    Phnom Penh, Cambodia
+                </p>
+
+                <a href="https://maps.app.goo.gl/b8nq4t8W7GaMkDMHA" target="_blank">
+                    <i class="fa-solid fa-location-dot"></i>
+                    View on Google Maps
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Follow Us
+                </h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <i class="fa-brands fa-facebook"></i>
+                        Facebook
+                    </a>
+
+                    <a href="https://www.messenger.com/" target="_blank">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                        Messenger
+                    </a>
+
+                    <a href="https://web.telegram.org/" target="_blank">
+                        <i class="fa-brands fa-telegram"></i>
+                        Telegram
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Trendo. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
